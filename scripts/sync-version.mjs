@@ -11,6 +11,8 @@
 //   src/version.ts                    NAME, VERSION, NPX (the pinned command) and HOMEPAGE
 //   presets/*.json                    the hook command
 //   skills/skill-xray/SKILL.md        every command the skill tells an agent to run
+//   .claude-plugin/plugin.json        the Claude Code plugin's hook command and its "version"
+//                                     (Claude Code keeps users on that version until it changes)
 //
 // Usage:
 //   node scripts/sync-version.mjs           rewrite the files (run after a version bump; npm
@@ -53,6 +55,12 @@ for (const f of readdirSync(join(root, 'presets')).filter((n) => n.endsWith('.js
 {
   const p = join(root, 'skills', pkg.name, 'SKILL.md');
   wanted.set(p, readFileSync(p, 'utf8').replace(PINNED, NPX));
+}
+{
+  // The plugin's version decides when Claude Code offers users an update, so it follows the
+  // package version too; a release that forgot it would leave plugin users on the old hook.
+  const p = join(root, '.claude-plugin', 'plugin.json');
+  wanted.set(p, readFileSync(p, 'utf8').replace(PINNED, NPX).replace(/"version": "[^"]*"/, `"version": "${pkg.version}"`));
 }
 
 let drift = 0;

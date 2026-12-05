@@ -1,0 +1,14 @@
+{
+  "name": "skill-xray",
+  "description": "skill-xray for Claude Code: the agent skill and the pre-install hook.",
+  "owner": {
+    "name": "Yash Gupta"
+  },
+  "plugins": [
+    {
+      "name": "skill-xray",
+      "source": "./",
+      "description": "Checks skills, MCP servers and plugins for malicious behaviour before install: a skill that tells the agent to run skill-xray, and a PreToolUse hook that scans installs run through Bash."
+    }
+  ]
+}
