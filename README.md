@@ -1,6 +1,6 @@
 # skill-xray
 
-skill-xray is a command-line tool and npm package that checks agent skills (`SKILL.md` folders), MCP servers, MCP configs, and Claude Code or Codex plugins for malicious content before installation, and reports the risk a new version adds over an old one (rug pulls). It combines an offline static stage with an optional model review (`--judge`) and an optional macOS behaviour sandbox (`--sandbox`). It ships as the `skill-xray` npm package (version 0.1.0) under the Apache-2.0 licence (see [LICENSE](LICENSE) and [NOTICE](NOTICE)), requires Node 22.13 or later, and has no runtime dependencies.
+skill-xray is a command-line tool and npm package that checks agent skills (`SKILL.md` folders), MCP servers, MCP configs, and Claude Code or Codex plugins for malicious content before installation, and reports the risk a new version adds over an old one (rug pulls). It combines an offline static stage with an optional model review (`--judge`) and an optional macOS behaviour sandbox (`--sandbox`). It ships as the `skill-xray` npm package (version 0.1.1) under the Apache-2.0 licence (see [LICENSE](LICENSE) and [NOTICE](NOTICE)), requires Node 22.13 or later, and has no runtime dependencies.
 
 Each scan assigns a verdict of `pass`, `review`, or `block`. An ESM entry point with TypeScript types (`check`, `diff`, `scanTree`, `diffScans`, `resolveTarget`, `parseTarget`, `verdictOf`, `textReport`, `diffTextReport`, `sarifReport`, the model review functions, and `VERSION`) ships in the package and loads with `require()` from CommonJS on Node 22.13 and later.
 
@@ -16,7 +16,7 @@ The npm package contains the scanner's own rule strings, so `skill-xray` (and ot
 
 ## Install and a first scan
 
-Install with `npm install -g skill-xray`, or run without installing via `npx --yes skill-xray@0.1.0 check <target>`.
+Install with `npm install -g skill-xray`, or run without installing via `npx --yes skill-xray@0.1.1 check <target>`.
 
 The agent skill alone installs with `npx skills add yashgupta-11/skill-xray --skill skill-xray`. In Claude Code, `/plugin marketplace add yashgupta-11/skill-xray` followed by `/plugin install skill-xray@skill-xray` installs the skill and the `presets/claude-code-hook.json` hook as a plugin.
 
@@ -24,7 +24,7 @@ The session below ran from a clone of the repository on samples from its test co
 
 ```console
 $ skill-xray check ./corpus/malicious/env-dump-webhook
-skill-xray 0.1.0: <repo>/corpus/malicious/env-dump-webhook
+skill-xray 0.1.1: <repo>/corpus/malicious/env-dump-webhook
 Type: skill; 3 files read
 Verdict: block (1 critical, 0 high, 0 medium, 0 low, 0 info)
 
@@ -38,7 +38,7 @@ Capabilities
 (exit 1)
 
 $ skill-xray check ./corpus/benign/api-client-script
-skill-xray 0.1.0: <repo>/corpus/benign/api-client-script
+skill-xray 0.1.1: <repo>/corpus/benign/api-client-script
 Type: skill; 3 files read
 Verdict: pass (0 critical, 0 high, 0 medium, 0 low, 0 info)
 Capabilities
@@ -48,7 +48,7 @@ No known risk pattern was found. That is not a guarantee that the package is saf
 (exit 0)
 
 $ skill-xray diff ./corpus/rugpull/postinstall-added/old ./corpus/rugpull/postinstall-added/new
-skill-xray 0.1.0: diff
+skill-xray 0.1.1: diff
 Old: <repo>/corpus/rugpull/postinstall-added/old (pass)
 New: <repo>/corpus/rugpull/postinstall-added/new (block)
 New risk: block (1 critical, 2 high, 0 medium, 2 low, 0 info)
@@ -170,7 +170,7 @@ Two hook presets ship in `presets/`. `presets/claude-code-hook.json` denies on `
         "hooks": [
           {
             "type": "command",
-            "command": "npx --yes skill-xray@0.1.0 hook claude-code",
+            "command": "npx --yes skill-xray@0.1.1 hook claude-code",
             "timeout": 60
           }
         ]

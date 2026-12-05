@@ -4,7 +4,18 @@ All notable changes to skill-xray are listed here, newest first.
 
 skill-xray follows [Semantic Versioning](https://semver.org/). While the version is 0.x, a breaking change raises the minor number (0.1.x to 0.2.0) and a fix or a backwards-compatible addition raises the patch number (0.1.0 to 0.1.1). Breaking changes are listed first in their entry under "Breaking". A caret range such as `^0.1.0` therefore accepts fixes but never a breaking change.
 
-## 0.1.0 (unreleased)
+## 0.1.1 (2026-12-05)
+
+### Added
+
+- Claude Code plugin: `/plugin marketplace add yashgupta-11/skill-xray` installs the skill and the pinned install hook.
+- The README names the `npx skills add` install line for the skill.
+
+### Changed
+
+- npm keywords.
+
+## 0.1.0 (2026-12-05)
 
 First release.
 

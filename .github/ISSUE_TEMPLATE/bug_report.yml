@@ -13,7 +13,7 @@ body:
     attributes:
       label: skill-xray version
       description: Output of `skill-xray --version`, or the version pinned in your hook preset.
-      placeholder: 0.1.0
+      placeholder: 0.1.1
     validations:
       required: true
   - type: dropdown

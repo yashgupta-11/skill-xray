@@ -6,7 +6,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "npx --yes skill-xray@0.1.0 hook claude-code",
+            "command": "npx --yes skill-xray@0.1.1 hook claude-code",
             "timeout": 60
           }
         ]

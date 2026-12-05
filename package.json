@@ -1,6 +1,6 @@
 {
   "name": "skill-xray",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Checks agent skills, MCP servers and Claude Code or Codex plugins for malicious behaviour before install, and flags risk added between versions.",
   "keywords": [
     "agent-skills",
