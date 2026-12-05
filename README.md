@@ -18,7 +18,7 @@ The npm package contains the scanner's own rule strings, so `skill-xray` (and ot
 
 Install with `npm install -g skill-xray`, or run without installing via `npx --yes skill-xray@0.1.0 check <target>`.
 
-The agent skill alone installs with `npx skills add yashgupta-11/skill-xray`. In Claude Code, `/plugin marketplace add yashgupta-11/skill-xray` followed by `/plugin install skill-xray@skill-xray` installs the skill and the `presets/claude-code-hook.json` hook as a plugin.
+The agent skill alone installs with `npx skills add yashgupta-11/skill-xray --skill skill-xray`. In Claude Code, `/plugin marketplace add yashgupta-11/skill-xray` followed by `/plugin install skill-xray@skill-xray` installs the skill and the `presets/claude-code-hook.json` hook as a plugin.
 
 The session below ran from a clone of the repository on samples from its test corpus, with the repository path shown as `<repo>` and output verbatim otherwise. The corpus samples are inert reconstructions of publicly reported attacks (every host is under `example.invalid` or a documentation address range; see [corpus/README.md](corpus/README.md)) and are not part of the npm package.
 
