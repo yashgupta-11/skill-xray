@@ -11,8 +11,12 @@
 //   src/version.ts                    NAME, VERSION, NPX (the pinned command) and HOMEPAGE
 //   presets/*.json                    the hook command
 //   skills/skill-xray/SKILL.md        every command the skill tells an agent to run
-//   .claude-plugin/plugin.json        the Claude Code plugin's hook command and its "version"
-//                                     (Claude Code keeps users on that version until it changes)
+//   plugins/skill-xray/               the Claude Code plugin: plugin.json's hook command and
+//                                     "version" (Claude Code keeps users on that version until it
+//                                     changes), and skills/skill-xray/SKILL.md, a copy of the skill
+//                                     above (the plugin lives in its own folder so an install copies
+//                                     only that folder, not the corpus or a node_modules built from
+//                                     package-lock.json)
 //
 // Usage:
 //   node scripts/sync-version.mjs           rewrite the files (run after a version bump; npm
@@ -52,15 +56,16 @@ for (const f of readdirSync(join(root, 'presets')).filter((n) => n.endsWith('.js
   const p = join(root, 'presets', f);
   wanted.set(p, readFileSync(p, 'utf8').replace(PINNED, NPX));
 }
-{
-  const p = join(root, 'skills', pkg.name, 'SKILL.md');
-  wanted.set(p, readFileSync(p, 'utf8').replace(PINNED, NPX));
-}
+const skill = readFileSync(join(root, 'skills', pkg.name, 'SKILL.md'), 'utf8').replace(PINNED, NPX);
+wanted.set(join(root, 'skills', pkg.name, 'SKILL.md'), skill);
 {
   // The plugin's version decides when Claude Code offers users an update, so it follows the
   // package version too; a release that forgot it would leave plugin users on the old hook.
-  const p = join(root, '.claude-plugin', 'plugin.json');
+  const dir = join(root, 'plugins', pkg.name);
+  const p = join(dir, '.claude-plugin', 'plugin.json');
   wanted.set(p, readFileSync(p, 'utf8').replace(PINNED, NPX).replace(/"version": "[^"]*"/, `"version": "${pkg.version}"`));
+  // The plugin's skill is byte-for-byte the packaged one: edit skills/, then run this script.
+  wanted.set(join(dir, 'skills', pkg.name, 'SKILL.md'), skill);
 }
 
 let drift = 0;

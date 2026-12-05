@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "skill-xray",
-      "source": "./",
+      "source": "./plugins/skill-xray",
       "description": "Checks skills, MCP servers and plugins for malicious behaviour before install: a skill that tells the agent to run skill-xray, and a PreToolUse hook that scans installs run through Bash."
     }
   ]

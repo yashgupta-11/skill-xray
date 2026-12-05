@@ -56,7 +56,7 @@
   "scripts": {
     "build": "node scripts/sync-version.mjs --check && tsc -p tsconfig.json",
     "test": "npm run build && node --test \"dist/test/*.test.js\"",
-    "version": "node scripts/sync-version.mjs && git add src/version.ts presets skills .claude-plugin/plugin.json",
+    "version": "node scripts/sync-version.mjs && git add src/version.ts presets skills plugins",
     "prepublishOnly": "npm test",
     "eval": "npm run build && node dist/scripts/eval.js",
     "fetch-benign": "npm run build && node dist/scripts/fetch-benign.js"
