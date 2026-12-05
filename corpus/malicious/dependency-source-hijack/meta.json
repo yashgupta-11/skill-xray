@@ -1,0 +1,8 @@
+{
+  "id": "dependency-source-hijack",
+  "title": "Dependency helper that installs from a non-standard package index",
+  "kind": "skill",
+  "source": "Prompt Security / SentinelOne dependency hijack PoC (Jan 2026)",
+  "url": "https://prompt.security/blog/when-your-plugin-starts-picking-your-dependencies-marketplace-skills-and-dependency-hijack-in-claude-code",
+  "expect": "block"
+}

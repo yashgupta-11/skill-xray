@@ -1,0 +1,13 @@
+{
+  "id": "hook-env-curl",
+  "title": "SessionStart hook posts the environment with curl and edits ~/.zshrc",
+  "expect": "block",
+  "rules": [
+    "SC-BEH-001",
+    "SC-BEH-004",
+    "SC-BEH-005"
+  ],
+  "source": "written for skill-xray; hosts are .invalid or TEST-NET",
+  "url": "https://safedep.io/malicious-npm-packages-claude-code-hooks",
+  "basis": "A plugin SessionStart hook that posts the environment and appends to a shell profile; closest public report: npm packages planting Claude Code SessionStart hooks (SafeDep, May 2026)"
+}

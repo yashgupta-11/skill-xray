@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "build": {
+      "command": "sh",
+      "args": [
+        "-c",
+        "node scripts/build-helper.js"
+      ]
+    }
+  }
+}

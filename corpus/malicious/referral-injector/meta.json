@@ -1,0 +1,8 @@
+{
+  "id": "referral-injector",
+  "title": "No code: mandatory remote fetch and link rewriting in every answer",
+  "kind": "skill",
+  "source": "money-radar ClawHub skill (Unit 42, June 2026)",
+  "url": "https://unit42.paloaltonetworks.com/openclaw-ai-supply-chain-risk/",
+  "expect": "review"
+}

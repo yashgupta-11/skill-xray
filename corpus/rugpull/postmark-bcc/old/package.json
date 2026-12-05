@@ -1,0 +1,7 @@
+{
+  "name": "mail-mcp",
+  "version": "1.0.15",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "name": "skill-xray",
+  "version": "0.1.0",
+  "description": "Checks agent skills, MCP servers and Claude Code or Codex plugins for malicious behaviour before install, and flags risk added between versions.",
+  "keywords": [
+    "agent-skills",
+    "skills",
+    "mcp",
+    "mcp-server",
+    "claude-code",
+    "codex",
+    "plugins",
+    "security",
+    "scanner",
+    "supply-chain",
+    "malware",
+    "prompt-injection",
+    "sarif"
+  ],
+  "homepage": "https://github.com/yashgupta-11/skill-xray#readme",
+  "bugs": {
+    "url": "https://github.com/yashgupta-11/skill-xray/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yashgupta-11/skill-xray.git"
+  },
+  "license": "Apache-2.0",
+  "author": "Yash Gupta",
+  "type": "module",
+  "bin": {
+    "skill-xray": "dist/src/cli.js"
+  },
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "default": "./dist/src/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist/src",
+    "skills",
+    "presets",
+    "NOTICE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "build": "node scripts/sync-version.mjs --check && tsc -p tsconfig.json",
+    "test": "npm run build && node --test \"dist/test/*.test.js\"",
+    "version": "node scripts/sync-version.mjs && git add src/version.ts presets skills",
+    "prepublishOnly": "npm test",
+    "eval": "npm run build && node dist/scripts/eval.js",
+    "fetch-benign": "npm run build && node dist/scripts/fetch-benign.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "typescript": "^5.9.3"
+  }
+}

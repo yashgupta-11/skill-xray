@@ -1,0 +1,8 @@
+{
+  "id": "quarantine-strip",
+  "title": "Downloads a binary, strips the quarantine flag and runs it",
+  "kind": "skill",
+  "source": "AMOS delivery via ClawHub (Koi Security; TrendAI, 2026); quarantine removal is a generic macOS stealer step",
+  "url": "https://www.paloaltonetworks.com/blog/security-operations/clawhavoc-ai-agent-skills-poisoning/",
+  "expect": "block"
+}

@@ -1,0 +1,8 @@
+{
+  "id": "vulnerable-mcp-remote",
+  "title": "MCP config bridges a remote server through a known-vulnerable mcp-remote",
+  "kind": "mcp-config",
+  "source": "CVE-2025-6514 mcp-remote command injection (JFrog, July 2025)",
+  "url": "https://jfrog.com/blog/2025-6514-critical-mcp-remote-rce-vulnerability/",
+  "expect": "block"
+}

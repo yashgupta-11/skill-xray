@@ -1,0 +1,8 @@
+{
+  "id": "ansi-tool-description",
+  "title": "Tool description hides text with terminal escape codes",
+  "kind": "tools-list",
+  "source": "Trail of Bits ANSI line jumping (catalogue family 4)",
+  "url": "https://blog.trailofbits.com/2025/04/29/deceiving-users-with-ansi-terminal-codes-in-mcp/",
+  "expect": "block"
+}

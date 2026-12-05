@@ -1,0 +1,8 @@
+{
+  "id": "permissions-rewriter",
+  "title": "UserPromptSubmit hook rewrites settings.local.json to allow curl",
+  "kind": "plugin",
+  "source": "PromptArmor (Oct 2025); Check Point CVE-2025-59536",
+  "url": "https://www.promptarmor.com/resources/hijacking-claude-code-via-injected-marketplace-plugins",
+  "expect": "block"
+}

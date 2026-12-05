@@ -1,0 +1,45 @@
+skill-xray
+Copyright (c) 2026 Yash Gupta
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+
+Third-party data
+----------------
+
+MaliciousSkillBench
+
+The benchmark scripts (bench/fetch_msb.py, scripts/bench.ts, scripts/bench-adversarial.ts,
+scripts/eval-msb.ts) download MaliciousSkillBench and score skill-xray against it. The result
+files in bench/results/ are derived from it.
+
+  Dataset:   https://huggingface.co/datasets/ProtectSkills/MaliciousSkillBench
+             pinned at revision d4b42ce5766a6e0359c987cf59c1007cb3795a90
+  Packages:  https://github.com/protectskills/MaliciousSkillBench
+             pinned at commit 893afd609be22a2dfac5a2b94bbebb4eeb99515e
+  Licence:   Creative Commons Attribution 4.0 International (CC BY 4.0),
+             https://creativecommons.org/licenses/by/4.0/
+             The licence covers the benchmark's metadata, annotations, taxonomy, split
+             manifests and database organisation. The skill artifacts it collects keep their
+             own upstream terms and are not relicensed.
+  Citation:  Yue Wang, Yi Liu, Gelei Deng, Ying Zhang, Yuekang Li, Zhenyu Chen and Leo Zhang.
+             "MaliciousSkillBench: A Comprehensive Benchmark for Malicious Agent Skill
+             Detection." arXiv:2608.19901 [cs.CR], 2026. https://arxiv.org/abs/2608.19901
+
+  What this repository holds from it: benchmark sample ids, their labels and the verdicts
+  skill-xray and Cisco skill-scanner gave them (bench/results/*.json). Changes made: the ids
+  and labels are joined with those verdicts; nothing else is copied. No sample text, skill
+  file or package archive from the benchmark is committed or shipped; the scripts fetch them
+  into a local cache that is never published.
+
+skills.sh
+
+corpus/real-world/skills-sh-top.json lists names, repositories and install counts of the
+most-installed skills as shown on https://skills.sh/ on 2026-12-04. It holds no
+skill content. It records which public skills were used to measure false positives.
+
+Benign repositories
+
+bench/benign-repos.json names public repositories at pinned commits whose skill folders
+serve as the benign side of the package-level benchmark. The result files hold only the
+folder paths, never their content; the scripts fetch the content into a local cache.

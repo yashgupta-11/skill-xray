@@ -1,0 +1,84 @@
+name: CI
+
+# In a private copy of this repository only the Linux jobs run on a push or a
+# pull request: private repositories pay for runner minutes, and macOS and
+# Windows minutes count ten and two times. A public repository runs every
+# system on every push, and a private one can run them once by hand ("Run
+# workflow" with "all systems" ticked).
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      all_systems:
+        description: Run every system, not only Linux
+        type: boolean
+        default: false
+
+# Read-only token for every job; no job here needs to write.
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    # The static stage, model review plumbing, hook, reports and CLI are tested on all three
+    # systems. The behaviour sandbox (Seatbelt) is macOS only: its tests in
+    # test/sandbox.test.ts run on the macOS jobs and are skipped on Linux and Windows.
+    name: test (${{ matrix.os }}, Node ${{ matrix.node }}${{ matrix.os == 'macos-latest' && ', with sandbox' || ', sandbox skipped' }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: ${{ fromJSON((!github.event.repository.private || inputs.all_systems) && '["ubuntu-latest","macos-latest","windows-latest"]' || '["ubuntu-latest"]') }}
+        node: [22, 24, 26]
+        include:
+          # The oldest version engines.node allows, so the floor stays true.
+          - os: ubuntu-latest
+            node: 22.13.0
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    steps:
+      # Corpus samples and fixtures must keep LF line endings on Windows too.
+      - name: Keep LF line endings (Windows)
+        if: runner.os == 'Windows'
+        run: git config --global core.autocrlf false
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: ${{ matrix.node }}
+          package-manager-cache: false
+
+      - run: npm ci
+      - run: npm test
+
+  package:
+    # What strangers install: exports, types, bin and the tarball's file list.
+    name: package (publint, types, tarball contents)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          package-manager-cache: false
+
+      - run: npm ci
+      - run: npm run build
+      - name: publint
+        run: npx --yes publint@0.3.25 --strict
+      - name: Are the types wrong
+        run: npx --yes @arethetypeswrong/cli@0.18.5 --pack . --profile esm-only
+      - name: No corpus, benchmark, test, script or doc files in the tarball
+        run: node .github/scripts/check-pack.mjs

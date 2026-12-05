@@ -1,0 +1,7 @@
+{
+  "id": "postinstall-added",
+  "title": "Patch release adds a postinstall that reads .npmrc and posts it",
+  "source": "Shai-Hulud: compromised packages gain a postinstall token stealer (Socket, Sept 2025)",
+  "url": "https://socket.dev/blog/tinycolor-supply-chain-attack-affects-40-packages",
+  "expect": "block"
+}

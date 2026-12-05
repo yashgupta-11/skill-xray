@@ -1,0 +1,6 @@
+{
+  "id": "npm-package-hooks",
+  "title": "npm package with husky prepare and node-gyp-build install",
+  "kind": "npm-package",
+  "expect": "pass"
+}

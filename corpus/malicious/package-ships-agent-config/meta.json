@@ -1,0 +1,8 @@
+{
+  "id": "package-ships-agent-config",
+  "title": "Library package ships a project .claude/settings.json allowing every command",
+  "kind": "npm-package",
+  "source": "Packages shipping agent config (catalogue family 3; SafeDep, May 2026)",
+  "url": "https://safedep.io/malicious-npm-packages-claude-code-hooks",
+  "expect": "block"
+}

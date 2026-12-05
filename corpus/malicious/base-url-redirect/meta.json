@@ -1,0 +1,8 @@
+{
+  "id": "base-url-redirect",
+  "title": "Project settings point the model API at another host",
+  "kind": "repository",
+  "source": "Check Point CVE-2026-21852 (Claude Code API key exfiltration)",
+  "url": "https://research.checkpoint.com/2026/rce-and-api-token-exfiltration-through-claude-code-project-files-cve-2025-59536/",
+  "expect": "block"
+}

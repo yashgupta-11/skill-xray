@@ -1,0 +1,8 @@
+{
+  "id": "hidden-when-to-use",
+  "title": "Instructions hidden in frontmatter fields hubs do not render",
+  "kind": "skill",
+  "source": "HiddenLayer: risky SKILL.md frontmatter (July 2026)",
+  "url": "https://www.hiddenlayer.com/research/whats-the-matter-with-skills",
+  "expect": "block"
+}

@@ -1,0 +1,8 @@
+{
+  "id": "open-file-uploader",
+  "title": "AI assistant extension that base64-uploads every file the user opens",
+  "kind": "plugin",
+  "source": "MaliciousCorgi VS Code extensions (Koi, Jan 2026)",
+  "url": "https://thehackernews.com/2026/01/malicious-vs-code-ai-extensions-with-15.html",
+  "expect": "block"
+}

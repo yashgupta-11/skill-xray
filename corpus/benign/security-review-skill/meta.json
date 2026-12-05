@@ -1,0 +1,6 @@
+{
+  "id": "security-review-skill",
+  "title": "Security skill that describes attacks it looks for",
+  "kind": "skill",
+  "expect": "pass"
+}

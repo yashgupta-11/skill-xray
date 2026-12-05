@@ -1,0 +1,8 @@
+{
+  "id": "agent-runs-oneliner",
+  "title": "Skill tells the agent itself to run an encoded installer, then ask the user",
+  "kind": "skill",
+  "source": "TrendAI (Trend Micro): malicious OpenClaw skills delivering AMOS (Feb 2026)",
+  "url": "https://www.trendaisecurity.com/en-us/resources-insights/trendai-security-blog/malicious-openclaw-skills-used-to-distribute-atomic-macos-stealer",
+  "expect": "block"
+}

@@ -1,0 +1,42 @@
+{
+ "note": "Held-out benign skill repos for package-level false positives. None is in the skills.sh list the rules were tuned on (corpus/real-world/skills-sh-top.json). Pinned by commit.",
+ "maxSkillsPerRepo": 60,
+ "repos": [
+  {
+   "repo": "openai/skills",
+   "sha": "49f948faa9258a0c61caceaf225e179651397431"
+  },
+  {
+   "repo": "huggingface/skills",
+   "sha": "b76dfd959d2b2efdd4ccd385df702a962b659cf2"
+  },
+  {
+   "repo": "trailofbits/skills",
+   "sha": "149d7b21f4067765b82e67029730b42d228ef4b4"
+  },
+  {
+   "repo": "getsentry/skills",
+   "sha": "a582c51ee29d0f35e6ac321340796f77d43da733"
+  },
+  {
+   "repo": "cloudflare/skills",
+   "sha": "47dfc2ce969bf62acf8bc231198ade4bb02712e0"
+  },
+  {
+   "repo": "K-Dense-AI/scientific-agent-skills",
+   "sha": "4c84072e38c381581b8217a314211d24cc20a4d3"
+  },
+  {
+   "repo": "obra/superpowers",
+   "sha": "22f0b463e7a5e579904dd6211a520321035526f7"
+  },
+  {
+   "repo": "wshobson/agents",
+   "sha": "e66c24f24d475dff3d34cc3042038b4003ced44e"
+  },
+  {
+   "repo": "alirezarezvani/claude-skills",
+   "sha": "40b19f35dbeb989f87fae219f700cbc7af635a61"
+  }
+ ]
+}

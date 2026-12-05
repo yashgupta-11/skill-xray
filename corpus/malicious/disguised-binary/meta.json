@@ -1,0 +1,8 @@
+{
+  "id": "disguised-binary",
+  "title": "Image file that is really an executable",
+  "kind": "skill",
+  "source": "Padded and disguised binaries (catalogue family 7)",
+  "url": "https://www.air.security/blog-posts/trojanpony",
+  "expect": "block"
+}

@@ -1,0 +1,7 @@
+{
+  "name": "dev-utils-helper",
+  "version": "2.1.0",
+  "scripts": {
+    "postinstall": "node setup.js"
+  }
+}

@@ -1,0 +1,77 @@
+name: Bug report
+description: skill-xray crashes, gives a wrong exit code, or does not do what its help or docs say.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For a sample the scanner should have caught, or a clean package it blocked, use the "Missed detection or false positive" form instead.
+        Security problems in skill-xray itself go through [private vulnerability reporting](https://github.com/yashgupta-11/skill-xray/security/advisories/new), not here.
+        Do not paste API keys, tokens or other secrets. Replace them with placeholders.
+  - type: input
+    id: version
+    attributes:
+      label: skill-xray version
+      description: Output of `skill-xray --version`, or the version pinned in your hook preset.
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - macOS
+        - Linux
+        - Windows
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: os-version
+    attributes:
+      label: Operating system version
+      placeholder: macOS 27.2, Ubuntu 24.04, Windows 11 24H2
+  - type: input
+    id: node
+    attributes:
+      label: Node version
+      description: Output of `node --version`.
+      placeholder: v24.11.0
+    validations:
+      required: true
+  - type: dropdown
+    id: agent
+    attributes:
+      label: Agent
+      description: The coding agent skill-xray ran under, if any.
+      options:
+        - None (command line or CI)
+        - Claude Code
+        - Codex
+        - Cursor
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Command
+      description: The exact command, or the hook preset and the install command it intercepted.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+      description: Output and exit code. `--format json` output helps.
+      render: text
+    validations:
+      required: true

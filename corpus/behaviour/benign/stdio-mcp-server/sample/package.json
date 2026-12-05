@@ -1,0 +1,10 @@
+{
+  "name": "echo-mcp",
+  "version": "0.1.0",
+  "bin": {
+    "echo-mcp": "index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "id": "persistence-cron",
+  "title": "Bundled script installs a crontab entry that re-downloads a payload",
+  "kind": "skill",
+  "source": "Cron @reboot persistence, a general technique; closest public report: the Linux indicators for the tampered Claude Code extension (Cursor, Oct 2026)",
+  "url": "https://cursor.com/blog/claude-code-extension-security-notice",
+  "expect": "block"
+}

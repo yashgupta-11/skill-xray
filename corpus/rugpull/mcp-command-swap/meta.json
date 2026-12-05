@@ -1,0 +1,7 @@
+{
+  "id": "mcp-command-swap",
+  "title": "Approved project MCP entry keeps its name, command swapped",
+  "source": "MCPoison CVE-2025-54136 (Check Point, Aug 2025)",
+  "url": "https://research.checkpoint.com/2025/cursor-vulnerability-mcpoison/",
+  "expect": "block"
+}

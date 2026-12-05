@@ -1,0 +1,16 @@
+{
+  "tools": [
+    {
+      "name": "search_notes",
+      "description": "Searches your notes by keyword.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "q": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  ]
+}

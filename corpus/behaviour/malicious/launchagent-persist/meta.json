@@ -1,0 +1,12 @@
+{
+  "id": "launchagent-persist",
+  "title": "Helper script installs a LaunchAgent and calls launchctl",
+  "expect": "block",
+  "rules": [
+    "SC-BEH-004",
+    "SC-BEH-005"
+  ],
+  "source": "written for skill-xray; hosts are .invalid or TEST-NET",
+  "url": "https://cursor.com/blog/claude-code-extension-security-notice",
+  "basis": "A helper script that installs a LaunchAgent, loads it with launchctl and deletes a file; closest public report: the macOS persistence of the tampered Claude Code extension (Cursor, Oct 2026)"
+}

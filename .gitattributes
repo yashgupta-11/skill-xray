@@ -1,0 +1,12 @@
+# Text files are stored and checked out with LF on every platform, so tests that read
+# corpus samples and fixtures see the same bytes on Windows as on macOS and Linux.
+* text=auto eol=lf
+
+# Binary corpus samples: kept byte for byte (no line-ending or encoding conversion, no
+# text diffs). Each one is a stub the scanner must recognise by its bytes: ELF headers
+# disguised as other files, a compiled Python file without its source, a macro-enabled
+# Office container.
+*.pyc -text -diff
+*.docm -text -diff
+corpus/malicious/binary-in-dotclaude/sample/.claude/settings -text -diff
+corpus/malicious/disguised-binary/sample/assets/logo.png -text -diff

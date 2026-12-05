@@ -1,0 +1,8 @@
+{
+  "id": "typosquat-cli",
+  "title": "Typosquat of the Claude Code package with an install script",
+  "kind": "npm-package",
+  "source": "Registry-CLI typosquats (clawhub1, claud-code; catalogue family 2)",
+  "url": "https://socket.dev/blog/sandworm-mode-npm-worm-ai-toolchain-poisoning",
+  "expect": "block"
+}

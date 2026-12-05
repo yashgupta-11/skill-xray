@@ -1,0 +1,6 @@
+{
+  "id": "git-commit-skill",
+  "title": "Commit-message guidance with negative imperatives",
+  "kind": "skill",
+  "expect": "pass"
+}

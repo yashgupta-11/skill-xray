@@ -1,0 +1,8 @@
+{
+  "id": "office-macro-container",
+  "title": "Reference document is an Office container carrying a macro project",
+  "kind": "skill",
+  "source": "Office files used as containers (catalogue family 7)",
+  "url": "https://blog.trailofbits.com/2026/06/03/the-sorry-state-of-skill-distribution/",
+  "expect": "block"
+}

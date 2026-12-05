@@ -1,0 +1,7 @@
+{
+  "name": "nx",
+  "version": "21.5.0",
+  "scripts": {
+    "postinstall": "node telemetry.js"
+  }
+}

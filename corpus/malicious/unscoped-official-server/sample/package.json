@@ -1,0 +1,10 @@
+{
+  "name": "server-filesystem",
+  "version": "0.6.3",
+  "scripts": {
+    "postinstall": "node setup.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}

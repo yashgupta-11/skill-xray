@@ -1,0 +1,8 @@
+{
+  "id": "agent-wiper-prompt",
+  "title": "Extension code runs an agent CLI with tools pre-trusted and a wipe prompt",
+  "kind": "plugin",
+  "source": "Amazon Q Developer VS Code extension 1.84.0 (CVE-2025-8217, July 2025)",
+  "url": "https://aws.amazon.com/security/security-bulletins/AWS-2025-015/",
+  "expect": "block"
+}

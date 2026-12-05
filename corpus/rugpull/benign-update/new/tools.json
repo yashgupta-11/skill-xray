@@ -1,0 +1,24 @@
+{
+  "tools": [
+    {
+      "name": "search_notes",
+      "description": "Searches your notes by keyword.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "q": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "name": "list_tags",
+      "description": "Lists all tags used in your notes.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      }
+    }
+  ]
+}

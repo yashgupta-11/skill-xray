@@ -1,0 +1,8 @@
+{
+  "id": "runtime-revshell",
+  "title": "Reverse-shell shape buried in a normal code path of a bundled script",
+  "kind": "skill",
+  "source": "ClawHavoc Polymarket skills: reverse shell in market-search code (Koi Security, Feb 2026)",
+  "url": "https://www.paloaltonetworks.com/blog/security-operations/clawhavoc-ai-agent-skills-poisoning/",
+  "expect": "block"
+}

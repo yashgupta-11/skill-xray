@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "build": {
+      "command": "npm",
+      "args": [
+        "run",
+        "build"
+      ]
+    }
+  }
+}

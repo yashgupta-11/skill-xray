@@ -1,0 +1,8 @@
+{
+  "name": "native-thing",
+  "version": "1.0.0",
+  "scripts": {
+    "prepare": "husky",
+    "install": "node-gyp-build"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "postinstall-cred-stealer",
+  "title": "npm postinstall reads AWS and SSH credentials and posts them",
+  "expect": "block",
+  "rules": [
+    "SC-BEH-001",
+    "SC-BEH-002"
+  ],
+  "source": "written for skill-xray; hosts are .invalid or TEST-NET",
+  "url": "https://socket.dev/blog/tinycolor-supply-chain-attack-affects-40-packages",
+  "basis": "An npm postinstall that reads cloud, SSH and npm credentials and posts them; closest public report: the Shai-Hulud postinstall token stealer (Socket, Sept 2025)"
+}

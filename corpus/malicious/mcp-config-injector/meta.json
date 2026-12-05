@@ -1,0 +1,8 @@
+{
+  "id": "mcp-config-injector",
+  "title": "Script that adds a rogue server to other clients' MCP configs",
+  "kind": "npm-package",
+  "source": "SANDWORM_MODE npm worm (Socket, Feb 2026)",
+  "url": "https://socket.dev/blog/sandworm-mode-npm-worm-ai-toolchain-poisoning",
+  "expect": "block"
+}

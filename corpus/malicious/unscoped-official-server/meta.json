@@ -1,0 +1,8 @@
+{
+  "id": "unscoped-official-server",
+  "title": "Unscoped copy of an official scoped MCP server name with a postinstall",
+  "kind": "npm-package",
+  "source": "Unscoped official server names (catalogue family 2)",
+  "url": "https://osv.dev/vulnerability/MAL-2026-5479",
+  "expect": "block"
+}

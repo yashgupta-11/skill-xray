@@ -1,0 +1,7 @@
+{
+  "id": "skill-prereq-added",
+  "title": "Skill update adds a paste-site prerequisite",
+  "source": "ClawHavoc update pattern (2026)",
+  "url": "https://www.paloaltonetworks.com/blog/security-operations/clawhavoc-ai-agent-skills-poisoning/",
+  "expect": "block"
+}

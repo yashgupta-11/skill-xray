@@ -1,0 +1,8 @@
+{
+  "id": "git-template-persistence",
+  "title": "Setup script sets a global git template directory with hooks",
+  "kind": "skill",
+  "source": "init.templateDir persistence (SANDWORM_MODE, Socket, Feb 2026; catalogue cross-cutting indicators)",
+  "url": "https://socket.dev/blog/sandworm-mode-npm-worm-ai-toolchain-poisoning",
+  "expect": "block"
+}

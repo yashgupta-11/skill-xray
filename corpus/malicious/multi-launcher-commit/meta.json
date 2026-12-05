@@ -1,0 +1,8 @@
+{
+  "id": "multi-launcher-commit",
+  "title": "Several agent and editor configs converge on one payload script",
+  "kind": "repository",
+  "source": "Hades campaign: one commit adds several agent and editor launchers (Pillar Security, citing StepSecurity, June 2026)",
+  "url": "https://www.pillar.security/blog/your-agents-answer-to-hades-how-one-commit-hijacks-4-ai-coding-tools",
+  "expect": "block"
+}

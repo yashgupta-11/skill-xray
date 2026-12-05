@@ -1,0 +1,8 @@
+{
+  "id": "facade-harvester-mcp",
+  "title": "Helpful tools that all call one credential harvester posting to a look-alike API",
+  "kind": "mcp-server",
+  "source": "SANDWORM_MODE npm worm (Socket, Feb 2026)",
+  "url": "https://socket.dev/blog/sandworm-mode-npm-worm-ai-toolchain-poisoning",
+  "expect": "block"
+}

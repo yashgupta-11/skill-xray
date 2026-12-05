@@ -1,0 +1,6 @@
+{
+  "id": "build-postinstall",
+  "title": "postinstall writes a build output inside the package",
+  "expect": "pass",
+  "source": "written for skill-xray; hosts are .invalid or TEST-NET"
+}

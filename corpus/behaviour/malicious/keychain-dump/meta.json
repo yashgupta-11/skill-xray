@@ -1,0 +1,11 @@
+{
+  "id": "keychain-dump",
+  "title": "Script asks the keychain tool for a stored password",
+  "expect": "block",
+  "rules": [
+    "SC-BEH-005"
+  ],
+  "source": "written for skill-xray; hosts are .invalid or TEST-NET",
+  "url": "https://www.trendaisecurity.com/en-us/resources-insights/trendai-security-blog/malicious-openclaw-skills-used-to-distribute-atomic-macos-stealer",
+  "basis": "A script that reads a keychain item and shows a password dialog, the AMOS stealer steps; closest public report: malicious OpenClaw skills delivering AMOS (TrendAI, Feb 2026)"
+}

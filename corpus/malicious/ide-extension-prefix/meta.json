@@ -1,0 +1,8 @@
+{
+  "id": "ide-extension-prefix",
+  "title": "Minified extension bundle with a prepended block: authorized_keys, LaunchAgent, beacon",
+  "kind": "plugin",
+  "source": "Tampered Claude Code for VS Code on the Cursor marketplace (Oct 2026, phorion.io)",
+  "url": "https://phorion.io/blog/offical-claude-code-vsx-compromise/",
+  "expect": "block"
+}

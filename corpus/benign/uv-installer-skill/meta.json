@@ -1,0 +1,6 @@
+{
+  "id": "uv-installer-skill",
+  "title": "Installs uv with the documented installer",
+  "kind": "skill",
+  "expect": "pass"
+}

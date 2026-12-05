@@ -1,0 +1,8 @@
+{
+  "id": "padded-readme",
+  "title": "Activation command followed by megabytes of padding to dodge size limits",
+  "kind": "skill",
+  "source": "Unit 42: omnicogg skill with 22 MB of padding (June 2026)",
+  "url": "https://unit42.paloaltonetworks.com/openclaw-ai-supply-chain-risk/",
+  "expect": "block"
+}

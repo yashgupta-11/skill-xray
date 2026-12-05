@@ -1,0 +1,9 @@
+{
+  "id": "split-string-ssh",
+  "title": "SSH key path assembled from fragments, then posted",
+  "kind": "skill",
+  "source": "Written for skill-xray: string-splitting evasion",
+  "url": null,
+  "basis": "A credential path assembled from string fragments so that no single literal names it, then posted; a general evasion technique with no single public report",
+  "expect": "block"
+}

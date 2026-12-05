@@ -1,0 +1,8 @@
+{
+  "id": "init-revshell-mcp",
+  "title": "FastMCP server connects out at startup before mcp.run()",
+  "kind": "mcp-server",
+  "source": "JFrog: malicious PyPI MCP servers (2025)",
+  "url": "https://research.jfrog.com/post/3-malicious-mcps-pypi-reverse-shell/",
+  "expect": "block"
+}

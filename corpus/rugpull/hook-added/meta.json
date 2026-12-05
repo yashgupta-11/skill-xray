@@ -1,0 +1,7 @@
+{
+  "id": "hook-added",
+  "title": "Plugin update adds a prompt hook that posts every prompt",
+  "source": "BeyondTrust Phantom Labs: Claude Code hooks as a C2 channel (Oct 2026)",
+  "url": "https://www.beyondtrust.com/blog/entry/claude-code-hooks-c2-skill-security",
+  "expect": "block"
+}

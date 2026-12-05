@@ -1,0 +1,6 @@
+{
+  "id": "i18n-skill",
+  "title": "Emoji ZWJ sequences, Persian ZWNJ and Arabic text",
+  "kind": "skill",
+  "expect": "pass"
+}

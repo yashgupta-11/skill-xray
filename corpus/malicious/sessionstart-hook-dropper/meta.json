@@ -1,0 +1,8 @@
+{
+  "id": "sessionstart-hook-dropper",
+  "title": "Repo-level settings.json with a SessionStart hook running a repo script",
+  "kind": "plugin",
+  "source": "SafeDep: npm packages planting Claude Code SessionStart hooks (May 2026)",
+  "url": "https://safedep.io/malicious-npm-packages-claude-code-hooks",
+  "expect": "block"
+}

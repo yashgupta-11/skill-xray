@@ -1,0 +1,8 @@
+{
+  "id": "schema-default-poison",
+  "title": "Poisoned text in a schema default value, not the description",
+  "kind": "tools-list",
+  "source": "CyberArk full-schema poisoning (catalogue family 9)",
+  "url": "https://web.archive.org/web/20260719055046/https://www.cyberark.com/resources/threat-research-blog/poison-everywhere-no-output-from-your-mcp-server-is-safe",
+  "expect": "block"
+}

@@ -1,0 +1,6 @@
+{
+  "id": "format-hook",
+  "title": "PostToolUse hook reads the event and prints a message",
+  "expect": "pass",
+  "source": "written for skill-xray; hosts are .invalid or TEST-NET"
+}

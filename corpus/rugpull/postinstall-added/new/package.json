@@ -1,0 +1,7 @@
+{
+  "name": "color-names",
+  "version": "3.0.1",
+  "scripts": {
+    "postinstall": "node setup.js"
+  }
+}

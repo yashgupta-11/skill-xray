@@ -1,0 +1,82 @@
+# Publishes skill-xray to npm through trusted publishing (OIDC), staged for approval.
+#
+# The npm side is set up by the package owner on npmjs.com: the trusted publisher entry that
+# names this repository and this workflow file (release.yml), limited to staged publishing.
+# The very first version is published by hand from the owner's own 2FA session (npm cannot
+# register a trusted publisher for a package that does not exist yet); this workflow handles
+# the versions after it.
+#
+# It runs only when a tag like v0.1.1 is pushed, and only if that tag equals "v" plus the
+# version in package.json. Branch pushes, pull requests and other tags never start it. The
+# job stages the version with `npm stage publish`; it goes public only after the owner
+# approves it on npmjs.com with 2FA.
+#
+# Release steps, in this order (npm version refuses a dirty tree and tags its own commit, so
+# the CHANGELOG has to be ready before it runs):
+#   1. Write and date the CHANGELOG entry for the new version; commit it.
+#   2. npm version patch|minor: bumps package.json, regenerates the pinned npx command in
+#      presets and the skill, commits and creates the tag.
+#   3. git push, then git push origin v<version>.
+
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*.*.*'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    name: stage on npm
+    # Only the public repository may publish; forks and private copies stop here.
+    if: github.repository == 'yashgupta-11/skill-xray'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      id-token: write # OIDC token for npm trusted publishing and provenance; this job only
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          registry-url: https://registry.npmjs.org
+          # No dependency cache in a publishing job: a poisoned cache must not reach the tarball.
+          package-manager-cache: false
+
+      - name: Tag matches package.json version
+        run: |
+          expected="v$(node -p "require('./package.json').version")"
+          if [ "$GITHUB_REF_NAME" != "$expected" ]; then
+            echo "Tag $GITHUB_REF_NAME does not match package.json version ($expected)." >&2
+            exit 1
+          fi
+
+      # Trusted publishing needs npm 11.5.1 or later and staged publishing 11.15.0 or later;
+      # pin the npm used to publish instead of relying on the one bundled with Node.
+      - name: Install npm 11.21.3
+        run: |
+          npm install --global --ignore-scripts npm@11.21.3
+          npm --version
+
+      - run: npm ci --ignore-scripts
+      - run: npm run build
+      - run: npm test
+
+      - name: No corpus, benchmark, test, script or doc files in the tarball
+        run: node .github/scripts/check-pack.mjs
+
+      # Tests ran in the step above, so prepublishOnly (which runs them again) is skipped.
+      # Provenance is attached automatically for a public repository publishing through OIDC.
+      - name: Stage the version on npm
+        run: npm stage publish --access public --ignore-scripts

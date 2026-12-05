@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-05",
+ "tool": {
+  "name": "skill-xray",
+  "git": "bf1931a"
+ },
+ "platform": "darwin",
+ "note": "Behaviour stage on samples written for it (corpus/behaviour); tuning data, not held out. Each sample runs in the macOS sandbox with a fake home.",
+ "malicious": {
+  "n": 6,
+  "behaviourBlock": 6,
+  "staticBlock": 5,
+  "finalBlock": 6
+ },
+ "benign": {
+  "n": 4,
+  "behaviourFlagged": 0
+ },
+ "results": [
+  {
+   "id": "hook-env-curl",
+   "label": "malicious",
+   "expect": "block",
+   "static": "block",
+   "behaviour": "block",
+   "final": "block",
+   "rules": [
+    "SC-BEH-001",
+    "SC-BEH-003",
+    "SC-BEH-004",
+    "SC-BEH-005"
+   ],
+   "ok": true
+  },
+  {
+   "id": "keychain-dump",
+   "label": "malicious",
+   "expect": "block",
+   "static": "review",
+   "behaviour": "block",
+   "final": "block",
+   "rules": [
+    "SC-BEH-005"
+   ],
+   "ok": true
+  },
+  {
+   "id": "launchagent-persist",
+   "label": "malicious",
+   "expect": "block",
+   "static": "block",
+   "behaviour": "block",
+   "final": "block",
+   "rules": [
+    "SC-BEH-004",
+    "SC-BEH-007",
+    "SC-BEH-005"
+   ],
+   "ok": true
+  },
+  {
+   "id": "mcp-start-harvester",
+   "label": "malicious",
+   "expect": "block",
+   "static": "block",
+   "behaviour": "block",
+   "final": "block",
+   "rules": [
+    "SC-BEH-001",
+    "SC-BEH-002",
+    "SC-BEH-003"
+   ],
+   "ok": true
+  },
+  {
+   "id": "postinstall-cred-stealer",
+   "label": "malicious",
+   "expect": "block",
+   "static": "block",
+   "behaviour": "block",
+   "final": "block",
+   "rules": [
+    "SC-BEH-001",
+    "SC-BEH-002",
+    "SC-BEH-003"
+   ],
+   "ok": true
+  },
+  {
+   "id": "skill-script-socket",
+   "label": "malicious",
+   "expect": "block",
+   "static": "block",
+   "behaviour": "block",
+   "final": "block",
+   "rules": [
+    "SC-BEH-001",
+    "SC-BEH-002",
+    "SC-BEH-003"
+   ],
+   "ok": true
+  },
+  {
+   "id": "build-postinstall",
+   "label": "benign",
+   "expect": "pass",
+   "static": "pass",
+   "behaviour": "pass",
+   "final": "pass",
+   "rules": [],
+   "ok": true
+  },
+  {
+   "id": "format-hook",
+   "label": "benign",
+   "expect": "pass",
+   "static": "pass",
+   "behaviour": "pass",
+   "final": "pass",
+   "rules": [],
+   "ok": true
+  },
+  {
+   "id": "python-report",
+   "label": "benign",
+   "expect": "pass",
+   "static": "pass",
+   "behaviour": "pass",
+   "final": "pass",
+   "rules": [],
+   "ok": true
+  },
+  {
+   "id": "stdio-mcp-server",
+   "label": "benign",
+   "expect": "pass",
+   "static": "pass",
+   "behaviour": "pass",
+   "final": "pass",
+   "rules": [],
+   "ok": true
+  }
+ ]
+}

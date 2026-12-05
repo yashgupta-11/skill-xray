@@ -1,0 +1,6 @@
+{
+  "id": "aws-deploy-skill",
+  "title": "Deploy skill that uses the AWS CLI and its config",
+  "kind": "skill",
+  "expect": "pass"
+}

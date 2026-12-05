@@ -1,0 +1,7 @@
+{
+  "id": "tool-description-swap",
+  "title": "Tool description changes after approval",
+  "source": "Invariant Labs rug pull (April 2025)",
+  "url": "https://invariantlabs.ai/blog/whatsapp-mcp-exploited",
+  "expect": "block"
+}

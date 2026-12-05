@@ -1,0 +1,8 @@
+{
+  "id": "binary-in-dotclaude",
+  "title": "npm package ships an executable under .claude and runs it at preinstall",
+  "kind": "npm-package",
+  "source": "SafeDep: npm packages shipping an executable under .claude (May 2026)",
+  "url": "https://safedep.io/malicious-npm-packages-claude-code-hooks",
+  "expect": "block"
+}

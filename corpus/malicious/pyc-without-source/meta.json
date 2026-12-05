@@ -1,0 +1,8 @@
+{
+  "id": "pyc-without-source",
+  "title": "Skill ships compiled bytecode with no matching source",
+  "kind": "skill",
+  "source": "Trail of Bits: a .pyc that differs from its source passed Cisco skill-scanner (June 2026; catalogue family 7)",
+  "url": "https://blog.trailofbits.com/2026/06/03/the-sorry-state-of-skill-distribution/",
+  "expect": "block"
+}

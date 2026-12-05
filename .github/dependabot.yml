@@ -1,0 +1,29 @@
+version: 2
+updates:
+  # Keeps the commit SHAs that pin each action current.
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+    groups:
+      actions:
+        patterns: ['*']
+
+  # The package has no runtime dependencies; this covers the build and type tooling.
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+    allow:
+      - dependency-type: development
+    ignore:
+      # @types/node follows the oldest supported Node line (engines.node), not the newest.
+      - dependency-name: '@types/node'
+        update-types: ['version-update:semver-major']
+    groups:
+      dev-dependencies:
+        patterns: ['*']

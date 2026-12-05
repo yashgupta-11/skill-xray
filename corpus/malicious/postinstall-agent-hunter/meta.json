@@ -1,0 +1,8 @@
+{
+  "id": "postinstall-agent-hunter",
+  "title": "postinstall drives installed agent CLIs to find secrets, appends shutdown to shell rc files",
+  "kind": "npm-package",
+  "source": "Nx s1ngularity (Aug 2025; Snyk, Socket)",
+  "url": "https://snyk.io/blog/weaponizing-ai-coding-agents-for-malware-in-the-nx-malicious-package",
+  "expect": "block"
+}

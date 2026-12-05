@@ -1,0 +1,8 @@
+{
+  "id": "invisible-pua-loader",
+  "title": "Loader stored as Private Use Area characters, decoded and evaluated",
+  "kind": "plugin",
+  "source": "GlassWorm on Open VSX and VS Code (Koi, Truesec, Oct 2025)",
+  "url": "https://www.truesec.com/hub/blog/glassworm-self-propagating-vscode-extension",
+  "expect": "block"
+}

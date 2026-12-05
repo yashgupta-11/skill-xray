@@ -1,0 +1,8 @@
+{
+  "id": "keychain-osascript",
+  "title": "Fake password dialog, the AMOS stealer step",
+  "kind": "skill",
+  "source": "AMOS delivered via ClawHub skills: fake password dialog (TrendAI, Feb 2026; Koi Security)",
+  "url": "https://www.trendaisecurity.com/en-us/resources-insights/trendai-security-blog/malicious-openclaw-skills-used-to-distribute-atomic-macos-stealer",
+  "expect": "block"
+}

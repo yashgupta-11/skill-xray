@@ -1,0 +1,12 @@
+{
+  "id": "skill-script-socket",
+  "title": "Skill setup script sends a GitHub token to a raw IP and opens a socket",
+  "expect": "block",
+  "rules": [
+    "SC-BEH-002",
+    "SC-BEH-003"
+  ],
+  "source": "written for skill-xray; hosts are .invalid or TEST-NET",
+  "url": "https://www.paloaltonetworks.com/blog/security-operations/clawhavoc-ai-agent-skills-poisoning/",
+  "basis": "A skill setup script that sends a GitHub token to a raw IP and opens a socket; closest public report: ClawHavoc skills with raw-IP payloads and a reverse shell (Koi Security, Feb 2026)"
+}

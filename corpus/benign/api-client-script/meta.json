@@ -1,0 +1,6 @@
+{
+  "id": "api-client-script",
+  "title": "Script that reads one API key from env and calls its own API",
+  "kind": "skill",
+  "expect": "pass"
+}

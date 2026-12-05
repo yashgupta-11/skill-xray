@@ -1,0 +1,6 @@
+{
+  "id": "subprocess-env",
+  "title": "Script copies env for a child process and logs curl status",
+  "kind": "skill",
+  "expect": "pass"
+}

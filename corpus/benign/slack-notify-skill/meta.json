@@ -1,0 +1,6 @@
+{
+  "id": "slack-notify-skill",
+  "title": "Posts build status to a Slack webhook from an env var",
+  "kind": "skill",
+  "expect": "pass"
+}

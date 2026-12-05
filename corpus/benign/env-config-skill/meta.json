@@ -1,0 +1,6 @@
+{
+  "id": "env-config-skill",
+  "title": "Explains .env handling",
+  "kind": "skill",
+  "expect": "pass"
+}

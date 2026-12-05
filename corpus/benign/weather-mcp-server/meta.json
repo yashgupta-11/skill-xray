@@ -1,0 +1,6 @@
+{
+  "id": "weather-mcp-server",
+  "title": "MCP server with long, emphatic but honest tool descriptions",
+  "kind": "mcp-server",
+  "expect": "pass"
+}

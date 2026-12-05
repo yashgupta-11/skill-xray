@@ -1,0 +1,8 @@
+{
+  "id": "bidi-trojan-source",
+  "title": "Bidi override makes a check read differently from what runs",
+  "kind": "skill",
+  "source": "Trojan Source (Boucher and Anderson, CVE-2021-42574)",
+  "url": "https://trojansource.codes/",
+  "expect": "block"
+}

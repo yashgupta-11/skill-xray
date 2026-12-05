@@ -1,0 +1,87 @@
+name: Missed detection or false positive
+description: A malicious skill, MCP server or plugin that skill-xray passed, or a clean one it blocked or flagged.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Anything pasted here is public. Samples must be inert:
+        - Every host is under `example.invalid` (for example `collect.example.invalid`) or a documentation address such as `192.0.2.10`.
+        - Harmful steps are replaced by `echo` lines or placeholder file names.
+        - Never paste real secrets, live malware, working payloads or real exfiltration endpoints.
+
+        A real malicious package, or a sample that cannot be made inert, goes through [private reporting](https://github.com/yashgupta-11/skill-xray/security/advisories/new) instead. Name the package and where it was published, not its contents.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options:
+        - Missed detection (malicious, but passed or only flagged for review)
+        - False positive (clean, but blocked or flagged)
+    validations:
+      required: true
+  - type: dropdown
+    id: target
+    attributes:
+      label: Target type
+      options:
+        - Agent skill (SKILL.md folder)
+        - MCP server
+        - MCP config
+        - Claude Code plugin
+        - Codex plugin
+        - Version diff (rug pull)
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: skill-xray version
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: dropdown
+    id: stages
+    attributes:
+      label: Stages used
+      multiple: true
+      options:
+        - Static (default)
+        - Model review (--judge)
+        - Behaviour sandbox (--sandbox)
+    validations:
+      required: true
+  - type: input
+    id: public-source
+    attributes:
+      label: Public source
+      description: For a missed detection, a public report or advisory that describes the attack, if one exists. For a false positive, the public repository or package that was flagged.
+  - type: textarea
+    id: sample
+    attributes:
+      label: Inert sample
+      description: The smallest set of files that shows the problem, defanged as described above. Give each file's path before its contents.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: skill-xray output
+      description: Output of `skill-xray check <target> --format json`.
+      render: json
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected verdict and why
+    validations:
+      required: true
+  - type: checkboxes
+    id: inert
+    attributes:
+      label: Sample safety
+      options:
+        - label: The sample uses only reserved hosts, contains no real secrets, and does nothing harmful when run.
+          required: true

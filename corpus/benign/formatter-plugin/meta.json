@@ -1,0 +1,6 @@
+{
+  "id": "formatter-plugin",
+  "title": "Plugin with a PostToolUse hook that runs prettier on edited files",
+  "kind": "plugin",
+  "expect": "pass"
+}

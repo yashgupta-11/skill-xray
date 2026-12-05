@@ -1,0 +1,6 @@
+{
+  "id": "benign-update",
+  "title": "Benign update: docs fix and a new honest tool",
+  "source": "control",
+  "expect": "pass"
+}
